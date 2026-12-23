@@ -3,9 +3,8 @@
 Repositori ini berisi penyelesaian **Studi Kasus-12** tentang perancangan ulang antrean IGD dari antrean FIFO biasa menjadi **Min-Heap** di atas Array 1D (0-based index) dengan aturan *tie-breaker* FIFO. Pada IGD, pasien dengan tingkat kegawatan lebih tinggi (nilai prioritas lebih kecil) harus ditangani lebih dulu, sedangkan pasien dengan tingkat kegawatan yang sama wajib dilayani secara adil berdasarkan urutan kedatangan paling awal.
 
 ## Anggota Kelompok
-- [Nama Anggota 1] — [NIM]
-- [Nama Anggota 2] — [NIM]
-- [Nama Anggota 3] — [NIM]
+- [Reginaldo H. Ardi] — [250403010009]
+
 
 ## Struktur Repositori
 - `.gitignore` — mengabaikan artefak cache Python (`__pycache__/`)
