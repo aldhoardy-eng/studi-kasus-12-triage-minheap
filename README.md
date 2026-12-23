@@ -11,11 +11,11 @@ Repositori ini berisi penyelesaian **Studi Kasus-12** tentang perancangan ulang 
 - `README.md` — dokumentasi proyek, hasil tracing, dan panduan menjalankan simulasi
 - `triage_simulasi.py` — implementasi `TaskPriorityQueue` berbasis Min-Heap dan visualisasi pohon *top-down*
 - `tahap-1-tracing.drawio` — file sumber diagram draw.io untuk Tahap 1
-- `tracing-tahap-1/tahap-1-tracing.png` — ekspor gambar diagram Array 1D dan Complete Binary Tree
+- `tahap-1-tracing.png.png` — diagram 4 tahap Array 1D dan Complete Binary Tree
 
 ## Tahap 1 — Unplugged Heap Tracing (Array 1D & Complete Binary Tree)
 
-![Tracing Tahap 1](tracing-tahap-1/tahap-1-tracing.png.png)
+![Tracing Tahap 1](tahap-1-tracing.png.png)
 
 Format tupel yang digunakan: `(level_prioritas, urutan_kedatangan, nama)` dengan aturan nilai `level_prioritas` lebih kecil berarti lebih kritis.
 
